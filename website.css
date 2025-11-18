@@ -1,0 +1,528 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body, h1, h2, h3, h4, h5, h6 {
+	font-family: 'Open Sans', sans-serif;
+}
+
+html, body {
+	min-height: 100%;
+    background: #fefcfc;
+}
+
+/* short nav */
+
+.short-nav{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: rgba(211, 232, 250, 0.523);
+    height: 40px;
+    padding-top: 10px;
+    word-spacing: 12px;
+}
+
+.short-nav a{
+    color:rgba(0, 0, 0, 0.484);
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+.short-nav a:hover{
+    opacity: 0.9;
+    color: rgb(7, 147, 247);
+}
+
+/* ----------------------------------------- */
+
+/* Mian Nav */
+
+.main-nav{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    height: 70px;
+    width: 100%;
+    background-color: white;
+    padding-top: 20px;
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+}
+
+.nav-content{
+    padding-top: 10px;
+    word-spacing: 12px;
+}
+
+.nav-content a{
+    color: rgba(0, 0, 0, 0.518);
+    text-decoration: none;
+     font-weight: 580;
+}
+
+.nav-content a:hover{
+    opacity: 0.8;
+    color: black;
+}
+
+.last button{
+    height: 40px;
+    width: 240px;
+    background-color:rgb(7, 147, 247) ;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+}
+
+.last button:hover{
+    opacity: 0.8;
+    background-color: white;
+    color:rgb(7, 147, 247);
+    border: 2px solid rgb(7, 147, 247);
+}
+
+/* ------------------------------------------------------------------- */
+
+/* Main Content */
+
+.main{
+    background-image: url("https://themewagon.github.io/docmed/img/banner/banner2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:600px;
+}
+
+.c1{
+    padding-top: 150px;
+    padding-left: 200px;
+    line-height: 75px;
+}
+
+.c1 button{
+    height: 60px;
+    width: 250px;
+    margin-top: 40px;
+    background-color:rgb(7, 147, 247);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.c1 button:hover{
+    opacity: 0.8;
+    background-color: white;
+    color:rgb(7, 147, 247);
+    border: 2px solid rgb(7, 147, 247);
+}
+
+.emergancey{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            justify-content: center;
+            height: 250px;
+            width: 100%;
+}
+
+.Hospitality1{
+    height: 250px;
+    width: 507px;
+    padding-top: 45px;
+    line-height: 40px;
+      background-color: rgba(34, 177, 253, 0.907);
+      color: rgba(255, 255, 255, 0.916);
+      padding-left: 50px;
+}
+
+.Hospitality1 button{
+      background-color: white;
+    color:rgb(7, 147, 247);
+    border: 2px solid rgb(7, 147, 247);
+    height: 35px;
+    width: 200px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+} 
+
+.Hospitality1 button:hover{
+    background-color:rgb(7, 147, 247);
+      color: white;
+}
+
+
+.Hospitality2{
+    height: 250px;
+    width: 506px;
+    padding-top: 45px;
+    line-height: 40px;
+      background-color: rgba(36, 129, 250, 0.907);
+      color: rgba(255, 255, 255, 0.916);
+      padding-left: 50px;
+}
+
+.Hospitality2 button{
+      background-color: white;
+    color:rgb(7, 147, 247);
+    border: 2px solid rgb(120, 197, 253);
+    height: 35px;
+    width: 200px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+} 
+
+.Hospitality2 button:hover{
+    background-color:rgb(7, 147, 247);
+      color: white;
+    
+}
+
+.Hospitality3{
+    height: 250px;
+    width: 507px;
+    padding-top: 45px;
+    line-height: 40px;
+      background-color: rgba(34, 177, 253, 0.907);
+      color: rgba(255, 255, 255, 0.916);
+      padding-left: 50px;
+}
+
+.Hospitality3 button{
+      background-color: white;
+    color:rgb(7, 147, 247);
+    border: 2px solid rgb(7, 147, 247);
+    height: 35px;
+    width: 200px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+} 
+
+.Hospitality3 button:hover{
+    background-color:rgb(7, 147, 247);
+      color: white;
+}
+
+.welcome{
+    height: 690px;
+}
+
+.w1{
+    margin-top: 130px;
+    margin-left: 850px;
+    width: 400px;
+}
+
+
+.w1 button{
+      background-color: white;
+    color:rgb(7, 147, 247);
+    border: 2px solid rgb(7, 147, 247);
+    height: 40px;
+    width: 120px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+} 
+
+.w1 button:hover{
+    background-color:rgb(7, 147, 247);
+      color: white;
+}
+
+
+.image{
+    position: relative;
+     bottom: 500px;
+}
+
+.image2{
+    position: absolute;
+    top: 130px;
+    left: 390px;
+}
+
+.tick{
+    padding-top: 20px;
+    font-size: 16px;
+    line-height: 40px;
+}
+
+.departments{
+    background-color: rgba(211, 232, 250, 0.471) ;
+    height: 1200px;
+}
+
+.dep{
+width: 400px;
+margin: auto;
+text-align: center;
+padding-top: 70px;
+
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: auto;
+    margin-top: 70px;
+    height: 900px;
+    width: 1150px;
+    
+}
+
+.d1{
+       height: 380px;
+       width: 300px;
+       background-color: white;
+}
+
+.d1 .da{
+    display: block;
+    padding-left: 30px;
+    font-weight: 400;
+    padding-top: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 28px;
+}
+
+.d1 a:hover{
+    color: rgb(3, 120, 244);
+}
+
+.img-container{
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.img-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.img-container img:hover{
+    scale: 1.1;
+}
+
+.quote{
+    background-image: url("https://themewagon.github.io/docmed/img/banner/banner.png");
+    height: 500px;
+   background-size: cover;
+
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: auto;
+    height: 90px;
+    background-color: rgba(211, 232, 250, 0.471) ;
+}
+
+.btn{
+    height: 90px;
+    width: 300px;
+}
+
+.btn button{
+height: 90px;
+width: 350px;
+background-color: rgba(245, 245, 245, 0.742);
+border: none;
+font-size: 25px;
+cursor: pointer;
+}
+
+.btn button:hover{
+    opacity: 0.8;
+    color: rgba(13, 13, 14, 0.818);
+}
+
+.quote2{
+    position: relative;
+    height: 500px;
+}
+
+.q1{
+    height: 200px;
+    width: 500px;
+    padding-top: 150px;
+    margin-left: 270px;
+}
+
+.q2{
+    position: absolute;
+    top: 70px;
+    left: 800px;
+}
+
+.container1{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 400px;
+    width: 1200px;
+    justify-content: space-evenly;
+    margin-left: 220px;
+    margin-top: 50px;
+}
+
+.doctor{
+    height: 340px;
+    width: 264px;
+    background-color:rgba(211, 232, 250, 0.523);
+    border-radius: 7px;
+}
+
+.doctor:hover{
+    background-color: rgba(103, 188, 248, 0.945);
+    color: white;
+}
+
+
+.img-container1{
+    overflow: hidden;
+}
+
+.img-container1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.img-container1 img:hover{
+    scale: 1.1;
+}
+
+.appointment{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    justify-content: center;
+    height: 230px;
+}
+
+.apmnt1{
+    height: 230px;
+    width: 760px;
+    background: linear-gradient(rgba(55, 133, 243, 0.721)),url("https://themewagon.github.io/docmed/img/banner/emergency-1.png");
+    background-position: center;
+    padding-top: 60px;
+    padding-left: 100px;
+    line-height: 35px;
+}
+
+.apmnt2{
+    height: 230px;
+    width: 760px;
+    background: linear-gradient(rgba(74, 148, 251, 0.468)),url("https://themewagon.github.io/docmed/img/banner/emergency-2.png");
+    background-position: center;
+       padding-top: 60px;
+    padding-left: 100px;
+    line-height: 35px;
+}
+
+
+.apmnt1 button{
+    color: white;
+    height: 35px;
+    width: 190px;
+    background-color: transparent;
+    border: white 2px solid;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+.apmnt1 button:hover{
+background-color: white;
+  color: rgb(27, 121, 230);
+}
+
+
+.apmnt2 button{
+    color: white;
+    height: 35px;
+    width: 190px;
+    background-color: transparent;
+    border: white 2px solid;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.apmnt2 button:hover{
+background-color: white;
+  color: rgb(27, 121, 230);
+}
+
+.footer{
+    background-color: rgba(7, 7, 4, 0.871);
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.f1{
+    height: 300px;
+    width: 350px;
+    margin-top: 120px;
+    margin-left: 70px;
+}
+
+.dep1{
+    padding-top: 120px;
+    height: 300px;
+    width: 300px;
+    
+}
+.dep1 a{
+    padding-top: 30px;
+    display: block;
+    color:rgba(206, 204, 204, 0.911);
+    text-decoration: none;
+    font-size: 17px;
+  
+}
+
+.dep1 a:hover{
+    color: rgb(0, 128, 255);
+    opacity: 0.9;
+}
+
+.last1{
+    background-color: black;
+    height: 90px;
+    padding-top: 40px;
+}
